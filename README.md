@@ -1,5 +1,4 @@
-# Exp2b-Program-to-Implement-Priority-Scheduling-
-# Experiment 2b: Priority CPU Scheduling Algorithm
+## Exp2b-Program-to-Implement-Priority-Scheduling-
 
 ## Aim
 
